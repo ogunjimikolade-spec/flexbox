@@ -1,0 +1,155 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+
+
+body {
+    background-color: rgb(101, 165, 207);
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.6;
+
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 0px;
+}
+
+#nav {
+    height: 80px;
+    width: 100%;
+    background-color: royalblue;
+
+}
+
+#nav .container {
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    align-items: center;
+
+}
+
+#nav .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    background-color: rgb(7, 52, 185);
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+#nav ul {
+    display: flex;
+    list-style: none;
+}
+
+
+#nav ul li {
+    display: inline-block;
+    margin-left: 30px;
+    background-color: rgb(7, 52, 185);
+    padding: 10px 15px;
+    border-radius: 15px;
+}
+
+#shalom {
+    background-color: rgb(7, 52, 185);
+    min-height: 200px;
+}
+
+#shalom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.boxes .container {
+    display: flex;
+    justify-content: space-between;
+
+
+}
+
+.box {
+    flex: 1;
+    background-color: rgb(7, 52, 185);
+    padding: 15px 20px;
+    margin: 20px 10px;
+    border-radius: 20px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.6);
+
+
+}
+
+.box h2 {
+    margin-bottom: 10px;
+}
+
+.box i {
+    font-size: 30px;
+    margin-right: 10px;
+}
+
+
+#shalom-content h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.shalom-image {
+    max-width: 400px;
+}
+
+
+img {
+    max-width: 100%;
+}
+
+#nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#nav a:hover {
+    color: rgb(19, 89, 136);
+    background-color: #fff;
+    padding: 10px 15px;
+    border-radius: 15px;
+}
+
+@media screen and (max-width: 768px) {
+    #shalom .container {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding-top: 20px;
+        justify-content: center;
+    }
+
+    #shalom .container div {
+        text-align: center;
+
+    }
+
+    ul .container {
+        display: block;
+    }
+
+    .boxes .container {
+        display: block;
+    }
+
+
+}
